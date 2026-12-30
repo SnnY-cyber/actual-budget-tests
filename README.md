@@ -2,19 +2,19 @@
 
 Browser tests for [Actual Budget](https://github.com/actualbudget/actual), an open source budgeting app, written with Python and Playwright. I run the app on my own computer and tested it by hand first.
 
-## The bugs I found
+## The bugs I reported
 
 ### Payment and Deposit round differently
 
 The same calculation is rounded differently in the Payment and Deposit fields. `25.50/4` is 6.375, but Payment saves 6.37 and Deposit saves 6.38. The two should cancel each other out, but the balance changes by 0.01.
 
-I reported it to the project: [actualbudget/actual#10240](https://github.com/actualbudget/actual/issues/10240). I found it in version 26.12.0.
+I reported it to the project: [actualbudget/actual#10240](https://github.com/actualbudget/actual/issues/10240). It happens in version 26.12.0.
 
 ### Unsplitting a payment loses its amount
 
 I split a payment of 100.00, left both new rows at 0.00 and merged it back with "Unsplit". The 100.00 payment is gone, and two transactions of 0.00 are left.
 
-I reported it to the project: [actualbudget/actual#10253](https://github.com/actualbudget/actual/issues/10253). I found it in version 26.12.0.
+I reported it to the project: [actualbudget/actual#10253](https://github.com/actualbudget/actual/issues/10253). It happens in version 26.12.0.
 
 ## Tests
 
