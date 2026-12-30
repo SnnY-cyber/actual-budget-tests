@@ -1,0 +1,8 @@
+# Actual's own data: budgets and the server password
+server-files/
+user-files/
+
+test-results/
+__pycache__/
+.pytest_cache/
+.venv/
