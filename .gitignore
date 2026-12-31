@@ -2,6 +2,7 @@
 server-files/
 user-files/
 
+screenshots/
 test-results/
 __pycache__/
 .pytest_cache/

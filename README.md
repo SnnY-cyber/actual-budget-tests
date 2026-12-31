@@ -54,6 +54,8 @@ python -m pytest test_unsplit.py -rx
 
 Expected result: 2 passed for the first file, 1 xfailed for each of the other two.
 
+Every test saves what it sees at the end as a picture in the `screenshots` folder, also when it fails. The next run overwrites it.
+
 - To watch the browser, add `--headed --slowmo 300`.
 - To see the rounding bug as a normal failure, run `python -m pytest test_rounding.py --runxfail`. The balance is 0.01 instead of 0.00.
 - To see the unsplit bug as a normal failure, run `python -m pytest test_unsplit.py --runxfail`. It finds 0.00 and 0.00 instead of 100.00.
